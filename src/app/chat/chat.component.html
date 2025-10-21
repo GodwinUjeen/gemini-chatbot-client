@@ -7,9 +7,9 @@
         <div *ngFor="let message of chatHistory()" class="message-block"
             [ngClass]="{'user': message.sender === 'user', 'gemini': message.sender === 'gemini'}">
 
-            <div class="message-role">
+            <!-- <div class="message-role">
                 {{ message.sender | titlecase }}
-            </div>
+            </div> -->
 
             <div class="message-content">
                 <markdown [data]="message.text"></markdown>
@@ -26,7 +26,8 @@
         <input [(ngModel)]="currentMessage" (keyup.enter)="sendMessage()" placeholder="Ask anything..."
             [disabled]="isLoading()">
         <button (click)="sendMessage()" [disabled]="isLoading() || !currentMessage.trim()">
-            <span class="send-icon">⬆️</span>
+            <mat-icon>send</mat-icon>
         </button>
+
     </div>
 </div>
