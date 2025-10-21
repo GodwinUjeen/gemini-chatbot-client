@@ -18,9 +18,9 @@ $copy-button-hover: #555;
 .chat-container {
     display: flex;
     flex-direction: column;
-    height: 80vh;
-    max-width: 500px;
-    margin: 40px auto;
+    height: 50vh;
+    max-width: 450px;
+    // margin: 40px auto;
     border: 1px solid $border-color;
     border-radius: 12px;
     overflow: hidden;
